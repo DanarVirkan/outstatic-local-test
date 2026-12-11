@@ -1,0 +1,22 @@
+{
+  "commit": "",
+  "generated": "2026-12-11T07:31:31.375Z",
+  "metadata": [
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "2632163293",
+        "path": "outstatic/content/_singletons/home.mdx"
+      },
+      "author": {
+        "name": "Michael Suwandi",
+        "picture": "https://avatars.githubusercontent.com/u/62247909?v=4"
+      },
+      "collection": "_singletons",
+      "publishedAt": "2026-12-11T07:31:17.946Z",
+      "slug": "home",
+      "status": "published",
+      "title": "Home"
+    }
+  ]
+}
